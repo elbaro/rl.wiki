@@ -35,6 +35,12 @@ https://github.com/apexrl/Imitation-Learning-Paper-Lists#learning-with-human-pre
 Distributional as in probability, not distributed computing.
 Explain key papers in distributional learning and distributional rl.
 
+> "A Distributional Perspective on Reinforcement Learning"
+
+What distribution do they model (policy, value, reward, ..)?
+How do they represent the distribution?
+What was the limitation of Wasserstein? Why KL was used for SGD?
+
 
 ## MDP
 
