@@ -33,7 +33,7 @@ https://github.com/apexrl/Imitation-Learning-Paper-Lists#learning-with-human-pre
 ## Distributional RL
 
 Distributional as in probability, not distributed computing.
-Explain key papers.
+Explain key papers in distributional learning and distributional rl.
 
 
 ## MDP
